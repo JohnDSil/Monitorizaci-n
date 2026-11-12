@@ -1,0 +1,11 @@
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Volcados de tráfico y archivos temporales de pruebas
+*.pcap
+top.info
+info.txt
