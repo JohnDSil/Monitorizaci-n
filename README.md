@@ -10,13 +10,6 @@
 
 ---
 
-## 📌 Descripción del Proyecto
-
-Repositorio de documentación técnica y prácticas sobre **monitorización de recursos, rendimiento del sistema y análisis del tráfico de red en GNU/Linux**, correspondiente al ciclo formativo de **Administración de Sistemas Informáticos en Red (ASIR)**.
-
-Aquí se recopilan los comandos, utilidades y procedimientos clave para diagnosticar el estado del hardware, procesos en ejecución, memoria, almacenamiento y actividad de red mediante capturas reales y guías paso a paso.
-
----
 
 ## 📑 Índice de Contenidos
 
